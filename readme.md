@@ -1,2 +1,2 @@
 SmartShop Project
-Main branch README updated today.
+Main + UI updated readme merged
